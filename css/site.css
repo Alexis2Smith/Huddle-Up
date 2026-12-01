@@ -197,3 +197,13 @@ h2{font-weight:800;line-height:1}
   .hero-person>img{object-position:65% center}
 }
 @media (max-width:1200px){.nav-links{gap:18px}.nav-links a{white-space:nowrap;font-size:.9rem}}
+/* Responsive polish: phones and tablets */
+@media (max-width:1050px){.destination-card:nth-child(even){transform:none}}
+@media (max-width:820px){
+  .signature-card{position:relative;left:auto;right:auto;bottom:auto;margin:-28px auto 28px;width:min(88%,360px)}
+  .section-head{gap:10px}
+  .destinations[style]{grid-template-columns:repeat(2,1fr)!important}
+  .contact-card a:not(.btn){display:inline-block;padding:8px 0}
+}
+input[type=checkbox]{width:20px!important;height:20px;margin:0 8px 0 0;vertical-align:-4px;accent-color:var(--purple)}
+@media (max-width:560px){.metric strong{font-size:1.6rem}}
